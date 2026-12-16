@@ -1,0 +1,46 @@
+schema: spec-driven
+
+context: |
+  PipelineOps is an open-source Platform Engineering
+  and CI/CD diagnostics project.
+
+  - Prioritize simplicity over premature abstractions.
+  - Prefer the Go standard library when appropriate.
+  - Keep the project runnable locally without paid cloud services.
+  - Write all specification artifacts in English.
+  - Treat learning and technical understanding as
+    first-class project requirements.
+
+rules:
+  proposal:
+    - Clearly describe the problem and motivation.
+    - Explicitly define what is out of scope.
+
+  design:
+    - Explain technical decisions and trade-offs.
+    - Justify new external dependencies.
+    - Consider failure scenarios and testability.
+
+  specs:
+    - Define measurable and testable requirements.
+    - Include happy paths and edge cases.
+    - Avoid ambiguous acceptance criteria.
+
+  tasks:
+    - Break implementation into small incremental tasks.
+    - Keep individual tasks under 90 minutes when possible.
+    - Include testing and documentation activities.
+
+operations:
+  apply:
+    guidance:
+      - Implement one task at a time.
+      - Explain relevant engineering concepts.
+      - Run applicable tests after each implementation.
+      - Do not commit or push without explicit approval.
+
+  archive:
+    guidance:
+      - Confirm acceptance criteria have been satisfied.
+      - Summarize implementation and validation results.
+      - Identify remaining technical debt.
